@@ -1,0 +1,5 @@
+# Build output (run build.ps1 to create it)
+MacDock.exe
+
+# Runtime log
+MacDock.log
